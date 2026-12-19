@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Shadow arhan MAX</string>
+    <string name="app_tagline">50-PLAYER 3D BATTLE ROYALE</string>
+    <string name="btn_play_now">DROP IN</string>
+    <string name="btn_lobby">LOBBY</string>
+    <string name="btn_skins">OUTFITS</string>
+    <string name="btn_armory">ARMORY</string>
+    <string name="btn_hud">HUD</string>
+    <string name="mode_solo">SOLO</string>
+    <string name="mode_duo">DUO</string>
+    <string name="mode_squad">SQUAD</string>
+    <string name="mode_offline">OFFLINE</string>
+    <string name="alive_label">ALIVE</string>
+    <string name="kills_label">KILLS</string>
+    <string name="zone_shrinking">BLUE ZONE SHRINKING</string>
+    <string name="zone_waiting">SAFE ZONE CLOSING IN</string>
+    <string name="victory_title">VICTORY ROYALE</string>
+    <string name="defeat_title">ELIMINATED</string>
+    <string name="btn_play_again">PLAY AGAIN</string>
+    <string name="btn_return_lobby">RETURN TO LOBBY</string>
+    <string name="btn_jump_plane">EJECT</string>
+    <string name="btn_open_chute">PARACHUTE</string>
+    <string name="btn_equip">EQUIP</string>
+    <string name="btn_equipped">EQUIPPED</string>
+</resources>

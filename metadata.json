@@ -1,0 +1,6 @@
+{
+  "name": "Shadow arhan MAX",
+  "description": "Ultra HD 3D Battle Royale shooting game with 50-player survival, parachute drop, iconic weapons, legendary skins, shrinking blue zone, and smart AI bots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
